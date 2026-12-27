@@ -9,7 +9,7 @@ proc-macro = true
 
 [dependencies]
 macro_magic = { path = "../../", features = ["proc_support"] }
-syn = { version = "2", features = ["full"] }
+syn = { version = "3", features = ["full"] }
 quote = "1"
 proc-macro2 = "1"
 derive-syn-parse = "0.2"

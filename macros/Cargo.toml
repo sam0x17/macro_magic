@@ -17,5 +17,5 @@ proc-macro = true
 
 [dependencies]
 quote = "1"
-syn = { version = "2", features = ["full"] }
+syn = { version = "3", features = ["full"] }
 macro_magic_core = { version = "0.6.0", path = "../core"}

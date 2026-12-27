@@ -436,7 +436,7 @@ pub fn export_tokens_macro_path(item_path: &Path) -> Path {
     let Some(last_seg) = macro_path.segments.pop() else {
         unreachable!("must have at least one segment")
     };
-    let last_seg = export_tokens_macro_ident(&last_seg.into_value().ident);
+    let last_seg = export_tokens_macro_ident(&last_seg.ident);
     macro_path.segments.push(last_seg.into());
     macro_path
 }

@@ -245,6 +245,9 @@ track of unique identifiers).
 
 ## Breaking Changes
 
+- **0.7.0** uses `syn` 3. If your proc-macro crate passes `syn` types to `macro_magic`
+  or implements `ForeignPath`, update its dependency to `syn = "3"`. For example,
+  `ForeignPath::foreign_path` now returns a path from `syn` 3.
 - **0.4x** removed `#[use_attr]` and `#[use_proc]` (they are no longer needed with the new
   self-calling macro style that has been adopted in 0.4x) and also removed the ability to
   access `#[export_tokens]` invocations in inaccessible locations like inside of functions and
@@ -260,4 +263,4 @@ track of unique identifiers).
   as mentioned above.
 
 More detailed historical change information can be found in
-[releases](https://github.com/sam0x17/docify/releases).
+[releases](https://github.com/sam0x17/macro_magic/releases).
